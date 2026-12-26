@@ -1,0 +1,100 @@
+[
+  [
+    "area",
+    "Market area",
+    [
+      "Al Furjan",
+      "Arjan",
+      "Business Bay",
+      "DAMAC Hills",
+      "Downtown Dubai",
+      "Dubai Creek Harbour",
+      "Dubai Healthcare City 2",
+      "Dubai Hills Estate",
+      "Dubai Marina",
+      "Dubai Silicon Oasis",
+      "Dubai South Residential District",
+      "Dubai Sports City",
+      "Dubai Studio City",
+      "Dubailand Residence Complex",
+      "International City",
+      "International City 3",
+      "Jumeirah Lakes Towers",
+      "Jumeirah Village Circle",
+      "Jumeirah Village Triangle",
+      "Liwan",
+      "Majan",
+      "Meydan One",
+      "Palm Jumeirah",
+      "Production City",
+      "Sobha Hartland",
+      "Town Square"
+    ],
+    "Jumeirah Lakes Towers"
+  ],
+  [
+    "price",
+    "Illustrative price · AED",
+    {
+      "min": 100000,
+      "max": 30000000,
+      "step": 1000
+    },
+    "1000000"
+  ],
+  [
+    "ltv",
+    "Loan share · %",
+    [
+      "40",
+      "50",
+      "55",
+      "60",
+      "65"
+    ],
+    "60"
+  ],
+  [
+    "rate",
+    "Nominal annual rate · %",
+    {
+      "min": 0,
+      "max": 15,
+      "step": 0.01
+    },
+    "6"
+  ],
+  [
+    "years",
+    "Term in years",
+    [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "25"
+  ],
+  [
+    "lost",
+    "Months of rent lost",
+    [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "2"
+  ],
+  [
+    "cost",
+    "Other annual costs · % of price",
+    {
+      "min": 0,
+      "max": 2,
+      "step": 0.1
+    },
+    "0"
+  ]
+]

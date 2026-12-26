@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1315" width="1060" height="1315" role="img" aria-labelledby="title desc">
+<title id="title">The rate at which the rent runs out</title><desc id="desc">Annual loan rate at cash break-even  /  60% financed over 25 years  /  After the service charge</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="45.00" text-anchor="start" font-size="18" font-weight="700" fill="#077568">TAZA     /     DUBAI     +     PAYMENT THRESHOLDS</text>
+<text x="38.00" y="98.00" text-anchor="start" font-size="37" font-weight="700" fill="#10284c">The rate at which the rent runs out</text>
+<text x="38.00" y="138.00" text-anchor="start" font-size="21" font-weight="400" fill="#49616c">Annual loan rate at cash break-even  /  60% financed over 25 years  /  After the service charge</text>
+<circle cx="46.00" cy="182.00" r="7" fill="#b64216"/>
+<text x="63.00" y="189.00" text-anchor="start" font-size="21" font-weight="700" fill="#b64216">10 months of rent</text>
+<circle cx="362.00" cy="182.00" r="7" fill="#077568"/>
+<text x="379.00" y="189.00" text-anchor="start" font-size="21" font-weight="700" fill="#077568">12 months of rent</text>
+<path d="M370.00 240.00 L370.00 1218.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="370.00" y="228.00" text-anchor="middle" font-size="18" font-weight="400" fill="#49616c">0%</text>
+<path d="M468.00 240.00 L468.00 1218.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="468.00" y="228.00" text-anchor="middle" font-size="18" font-weight="400" fill="#49616c">2%</text>
+<path d="M566.00 240.00 L566.00 1218.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="566.00" y="228.00" text-anchor="middle" font-size="18" font-weight="400" fill="#49616c">4%</text>
+<path d="M664.00 240.00 L664.00 1218.00" stroke="#10284c" stroke-width="2" fill="none"/>
+<text x="664.00" y="228.00" text-anchor="middle" font-size="18" font-weight="400" fill="#49616c">6%</text>
+<path d="M762.00 240.00 L762.00 1218.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="762.00" y="228.00" text-anchor="middle" font-size="18" font-weight="400" fill="#49616c">8%</text>
+<path d="M860.00 240.00 L860.00 1218.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="860.00" y="228.00" text-anchor="middle" font-size="18" font-weight="400" fill="#49616c">10%</text>
+<path d="M958.00 240.00 L958.00 1218.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="958.00" y="228.00" text-anchor="middle" font-size="18" font-weight="400" fill="#49616c">12%</text>
+<text x="38.00" y="274.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubai Silicon Oasis</text>
+<path d="M766.06 267.00 L904.59 267.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="766.06" cy="267.00" r="7" fill="#b64216"/>
+<circle cx="904.59" cy="267.00" r="7" fill="#077568"/>
+<text x="753.06" y="273.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">8.08</text>
+<text x="917.59" y="273.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.91</text>
+<text x="38.00" y="311.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubai Studio City</text>
+<path d="M764.87 304.00 L899.87 304.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="764.87" cy="304.00" r="7" fill="#b64216"/>
+<circle cx="899.87" cy="304.00" r="7" fill="#077568"/>
+<text x="751.87" y="310.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">8.06</text>
+<text x="912.87" y="310.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.81</text>
+<text x="38.00" y="348.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Production City</text>
+<path d="M747.84 341.00 L887.54 341.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="747.84" cy="341.00" r="7" fill="#b64216"/>
+<circle cx="887.54" cy="341.00" r="7" fill="#077568"/>
+<text x="734.84" y="347.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.71</text>
+<text x="900.54" y="347.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.56</text>
+<text x="38.00" y="385.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubailand Residence Complex</text>
+<path d="M742.47 378.00 L881.82 378.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="742.47" cy="378.00" r="7" fill="#b64216"/>
+<circle cx="881.82" cy="378.00" r="7" fill="#077568"/>
+<text x="729.47" y="384.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.60</text>
+<text x="894.82" y="384.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.45</text>
+<text x="38.00" y="422.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubai Sports City</text>
+<path d="M741.60 415.00 L879.91 415.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="741.60" cy="415.00" r="7" fill="#b64216"/>
+<circle cx="879.91" cy="415.00" r="7" fill="#077568"/>
+<text x="728.60" y="421.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.58</text>
+<text x="892.91" y="421.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.41</text>
+<text x="38.00" y="459.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">International City 3</text>
+<path d="M736.20 452.00 L873.21 452.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="736.20" cy="452.00" r="7" fill="#b64216"/>
+<circle cx="873.21" cy="452.00" r="7" fill="#077568"/>
+<text x="723.20" y="458.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.47</text>
+<text x="886.21" y="458.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.27</text>
+<text x="38.00" y="496.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Arjan</text>
+<path d="M734.11 489.00 L863.60 489.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="734.11" cy="489.00" r="7" fill="#b64216"/>
+<circle cx="863.60" cy="489.00" r="7" fill="#077568"/>
+<text x="721.11" y="495.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.43</text>
+<text x="876.60" y="495.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.07</text>
+<text x="38.00" y="533.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Jumeirah Village Triangle</text>
+<path d="M731.66 526.00 L865.53 526.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="731.66" cy="526.00" r="7" fill="#b64216"/>
+<circle cx="865.53" cy="526.00" r="7" fill="#077568"/>
+<text x="718.66" y="532.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.38</text>
+<text x="878.53" y="532.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.11</text>
+<text x="38.00" y="570.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">International City</text>
+<path d="M724.28 563.00 L863.60 563.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="724.28" cy="563.00" r="7" fill="#b64216"/>
+<circle cx="863.60" cy="563.00" r="7" fill="#077568"/>
+<text x="711.28" y="569.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.23</text>
+<text x="876.60" y="569.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">10.07</text>
+<text x="38.00" y="607.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Liwan</text>
+<path d="M720.39 600.00 L854.91 600.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="720.39" cy="600.00" r="7" fill="#b64216"/>
+<circle cx="854.91" cy="600.00" r="7" fill="#077568"/>
+<text x="707.39" y="606.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.15</text>
+<text x="867.91" y="606.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">9.90</text>
+<text x="38.00" y="644.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Al Furjan</text>
+<path d="M718.10 637.00 L844.23 637.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="718.10" cy="637.00" r="7" fill="#b64216"/>
+<circle cx="844.23" cy="637.00" r="7" fill="#077568"/>
+<text x="705.10" y="643.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">7.10</text>
+<text x="857.23" y="643.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">9.68</text>
+<text x="38.00" y="681.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Jumeirah Village Circle</text>
+<path d="M693.95 674.00 L821.68 674.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="693.95" cy="674.00" r="7" fill="#b64216"/>
+<circle cx="821.68" cy="674.00" r="7" fill="#077568"/>
+<text x="680.95" y="680.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">6.61</text>
+<text x="834.68" y="680.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">9.22</text>
+<text x="38.00" y="718.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Meydan One</text>
+<path d="M689.06 711.00 L810.78 711.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="689.06" cy="711.00" r="7" fill="#b64216"/>
+<circle cx="810.78" cy="711.00" r="7" fill="#077568"/>
+<text x="676.06" y="717.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">6.51</text>
+<text x="823.78" y="717.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">9.00</text>
+<text x="38.00" y="755.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Majan</text>
+<path d="M676.29 748.00 L803.81 748.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="676.29" cy="748.00" r="7" fill="#b64216"/>
+<circle cx="803.81" cy="748.00" r="7" fill="#077568"/>
+<text x="663.29" y="754.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">6.25</text>
+<text x="816.81" y="754.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">8.85</text>
+<text x="38.00" y="792.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubai South Residential District</text>
+<path d="M672.43 785.00 L802.81 785.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="672.43" cy="785.00" r="7" fill="#b64216"/>
+<circle cx="802.81" cy="785.00" r="7" fill="#077568"/>
+<text x="659.43" y="791.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">6.17</text>
+<text x="815.81" y="791.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">8.83</text>
+<text x="38.00" y="829.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Town Square</text>
+<path d="M672.06 822.00 L796.80 822.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="672.06" cy="822.00" r="7" fill="#b64216"/>
+<circle cx="796.80" cy="822.00" r="7" fill="#077568"/>
+<text x="659.06" y="828.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">6.16</text>
+<text x="809.80" y="828.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">8.71</text>
+<text x="38.00" y="866.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Jumeirah Lakes Towers</text>
+<path d="M665.23 859.00 L786.74 859.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="665.23" cy="859.00" r="7" fill="#b64216"/>
+<circle cx="786.74" cy="859.00" r="7" fill="#077568"/>
+<text x="652.23" y="865.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">6.03</text>
+<text x="799.74" y="865.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">8.50</text>
+<text x="38.00" y="903.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">DAMAC Hills</text>
+<path d="M660.77 896.00 L791.78 896.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="660.77" cy="896.00" r="7" fill="#b64216"/>
+<circle cx="791.78" cy="896.00" r="7" fill="#077568"/>
+<text x="647.77" y="902.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">5.93</text>
+<text x="804.78" y="902.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">8.61</text>
+<text x="38.00" y="940.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubai Healthcare City 2</text>
+<path d="M649.17 933.00 L769.47 933.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="649.17" cy="933.00" r="7" fill="#b64216"/>
+<circle cx="769.47" cy="933.00" r="7" fill="#077568"/>
+<text x="636.17" y="939.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">5.70</text>
+<text x="782.47" y="939.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">8.15</text>
+<text x="38.00" y="977.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Sobha Hartland</text>
+<path d="M639.91 970.00 L753.03 970.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="639.91" cy="970.00" r="7" fill="#b64216"/>
+<circle cx="753.03" cy="970.00" r="7" fill="#077568"/>
+<text x="626.91" y="976.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">5.51</text>
+<text x="766.03" y="976.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">7.82</text>
+<text x="38.00" y="1014.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Business Bay</text>
+<path d="M624.22 1007.00 L742.64 1007.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="624.22" cy="1007.00" r="7" fill="#b64216"/>
+<circle cx="742.64" cy="1007.00" r="7" fill="#077568"/>
+<text x="611.22" y="1013.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">5.19</text>
+<text x="755.64" y="1013.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">7.60</text>
+<text x="38.00" y="1051.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubai Hills Estate</text>
+<path d="M608.08 1044.00 L720.57 1044.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="608.08" cy="1044.00" r="7" fill="#b64216"/>
+<circle cx="720.57" cy="1044.00" r="7" fill="#077568"/>
+<text x="595.08" y="1050.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">4.86</text>
+<text x="733.57" y="1050.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">7.15</text>
+<text x="38.00" y="1088.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubai Marina</text>
+<path d="M583.84 1081.00 L694.85 1081.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="583.84" cy="1081.00" r="7" fill="#b64216"/>
+<circle cx="694.85" cy="1081.00" r="7" fill="#077568"/>
+<text x="570.84" y="1087.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">4.36</text>
+<text x="707.85" y="1087.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">6.63</text>
+<text x="38.00" y="1125.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Dubai Creek Harbour</text>
+<path d="M554.78 1118.00 L660.77 1118.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="554.78" cy="1118.00" r="7" fill="#b64216"/>
+<circle cx="660.77" cy="1118.00" r="7" fill="#077568"/>
+<text x="541.78" y="1124.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">3.77</text>
+<text x="673.77" y="1124.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">5.93</text>
+<text x="38.00" y="1162.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Downtown Dubai</text>
+<path d="M548.30 1155.00 L652.92 1155.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="548.30" cy="1155.00" r="7" fill="#b64216"/>
+<circle cx="652.92" cy="1155.00" r="7" fill="#077568"/>
+<text x="535.30" y="1161.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">3.64</text>
+<text x="665.92" y="1161.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">5.77</text>
+<text x="38.00" y="1199.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Palm Jumeirah</text>
+<path d="M473.79 1192.00 L580.62 1192.00" stroke="#a6b8bb" stroke-width="4" fill="none"/>
+<circle cx="473.79" cy="1192.00" r="7" fill="#b64216"/>
+<circle cx="580.62" cy="1192.00" r="7" fill="#077568"/>
+<text x="460.79" y="1198.00" text-anchor="end" font-size="17" font-weight="700" fill="#b64216">2.12</text>
+<text x="593.62" y="1198.00" text-anchor="start" font-size="17" font-weight="700" fill="#077568">4.30</text>
+<path d="M38.00 1249.00 L1022.00 1249.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="38.00" y="1289.00" text-anchor="start" font-size="17" font-weight="400" fill="#49616c">Taza  ·  taza.ae      /      Dubai Land Department   •   Year to November 2026   •   Other costs excluded   •   Reference line at 6%</text>
+</g></svg>

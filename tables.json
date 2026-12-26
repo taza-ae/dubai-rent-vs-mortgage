@@ -1,0 +1,64 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 26,
+    "fields": [
+      "area",
+      "buildings",
+      "contracts",
+      "gross_pct",
+      "after_charge_pct",
+      "ten_month_cash_pct",
+      "debt_pct",
+      "balance_full_aed_per_million",
+      "balance_ten_aed_per_million",
+      "max_lost_months",
+      "rate_full_pct",
+      "rate_ten_pct",
+      "max_ltv_ten_pct"
+    ]
+  },
+  {
+    "name": "rates",
+    "path": "rates.csv",
+    "rows": 936,
+    "fields": [
+      "area",
+      "ltv_pct",
+      "years",
+      "months_lost",
+      "cash_pct",
+      "break_even_rate_pct"
+    ]
+  },
+  {
+    "name": "samples",
+    "path": "samples.csv",
+    "rows": 15,
+    "fields": [
+      "min_buildings",
+      "months_lost",
+      "areas",
+      "covered_at_6pct",
+      "median_rate_pct"
+    ]
+  },
+  {
+    "name": "scenarios",
+    "path": "scenarios.csv",
+    "rows": 756,
+    "fields": [
+      "ltv_pct",
+      "years",
+      "rate_pct",
+      "months_lost",
+      "other_cost_pct_price",
+      "debt_pct",
+      "areas_covered",
+      "low_count",
+      "high_count",
+      "median_balance_aed_per_million"
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": "dubai-rent-vs-mortgage",
+  "title": "When does Dubai rent stop covering the mortgage?",
+  "edition": "1.0.0",
+  "coverage": "Apartment yields for December 2025 to November 2026 · Illustrative fixed-rate loans",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-rent-vs-mortgage",
+  "credit": "Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://github.com/taza-ae/dubai-rent-vs-mortgage/releases/tag/v1.0.0",
+  "provider": "Dubai Land Department · Taza rental yields · Central Bank of the UAE",
+  "license": "CC BY 4.0",
+  "terms": "https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/NOTICE.md",
+  "summary": "At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs.",
+  "context": "At ten months of rent the median break-even loan rate across the 26 areas is about 6.38%. Allowing another 0.5% of the purchase price in annual costs cuts the count covering a 6% loan from 17 to 10 at published precision.",
+  "limitations": "Area averages from matched apartments. Hypothetical constant rates, loan shares and rent interruptions. Positive cash balances omit other costs and say nothing about individual approvals or investment returns.",
+  "method": "Calculate monthly principal and interest on a level-payment loan. Subtract the full annual service charge and any lost gross rent from rent. Solve for the annual loan rate at which the remainder equals twelve payments.",
+  "summary_ar": "عند تمويل ٦٠٪ من السعر لمدة ٢٥ عاماً بفائدة ٦٪، يغطي متوسط الإيجار بعد رسوم الخدمات الأقساط في ٢٣ من أصل ٢٦ منطقة بدبي، وينخفض العدد إلى ١٧ عند فقدان إيجار شهرين، قبل النفقات الأخرى.",
+  "rows": 26,
+  "csv": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/data.csv",
+  "json": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/records.json",
+  "schema": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/datapackage.json",
+  "chart": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/chart.png",
+  "svg": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/chart.svg",
+  "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/embed.html",
+  "html": "<iframe title=\"When does Dubai rent stop covering the mortgage?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
+  "inputs": "https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/METHOD.md",
+  "headline": "At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs.",
+  "doi": null,
+  "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "rates",
+      "path": "rates.csv",
+      "rows": 936,
+      "fields": [
+        "area",
+        "ltv_pct",
+        "years",
+        "months_lost",
+        "cash_pct",
+        "break_even_rate_pct"
+      ]
+    },
+    {
+      "name": "samples",
+      "path": "samples.csv",
+      "rows": 15,
+      "fields": [
+        "min_buildings",
+        "months_lost",
+        "areas",
+        "covered_at_6pct",
+        "median_rate_pct"
+      ]
+    },
+    {
+      "name": "scenarios",
+      "path": "scenarios.csv",
+      "rows": 756,
+      "fields": [
+        "ltv_pct",
+        "years",
+        "rate_pct",
+        "months_lost",
+        "other_cost_pct_price",
+        "debt_pct",
+        "areas_covered",
+        "low_count",
+        "high_count",
+        "median_balance_aed_per_million"
+      ]
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage"
+}

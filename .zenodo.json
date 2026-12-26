@@ -1,0 +1,33 @@
+{
+  "title": "When does Dubai rent stop covering the mortgage?",
+  "description": "<p><strong>At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs.</strong></p><p>At ten months of rent the median break-even loan rate across the 26 areas is about 6.38%. Allowing another 0.5% of the purchase price in annual costs cuts the count covering a 6% loan from 17 to 10 at published precision.</p><p>Apartment yields for December 2025 to November 2026 · Illustrative fixed-rate loans. Calculate monthly principal and interest on a level-payment loan. Subtract the full annual service charge and any lost gross rent from rent. Solve for the annual loan rate at which the remainder equals twelve payments.</p><p>Area averages from matched apartments. Hypothetical constant rates, loan shares and rent interruptions. Positive cash balances omit other costs and say nothing about individual approvals or investment returns.</p><p>26 rows, 3 supporting tables, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-rent-vs-mortgage\">Research and sources</a></p><p>عند تمويل ٦٠٪ من السعر لمدة ٢٥ عاماً بفائدة ٦٪، يغطي متوسط الإيجار بعد رسوم الخدمات الأقساط في ٢٣ من أصل ٢٦ منطقة بدبي، وينخفض العدد إلى ١٧ عند فقدان إيجار شهرين، قبل النفقات الأخرى.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. MIT for code, CC BY 4.0 for derived tables. See <a href=\"https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Dubai mortgage",
+    "rental yield",
+    "vacancy",
+    "loan to value",
+    "service charges",
+    "debt service"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

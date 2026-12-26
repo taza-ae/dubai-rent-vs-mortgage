@@ -1,0 +1,112 @@
+{
+  "name": "dubai-rent-vs-mortgage",
+  "title": "When does Dubai rent stop covering the mortgage?",
+  "description": "At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs. Area averages from matched apartments. Hypothetical constant rates, loan shares and rent interruptions. Positive cash balances omit other costs and say nothing about individual approvals or investment returns.",
+  "homepage": "https://github.com/taza-ae/dubai-rent-vs-mortgage",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0",
+      "path": "https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Taza market area"
+          },
+          {
+            "name": "buildings",
+            "type": "integer",
+            "description": "Finished apartment buildings in sample"
+          },
+          {
+            "name": "contracts",
+            "type": "integer",
+            "description": "Rental contracts behind the area yield"
+          },
+          {
+            "name": "gross_pct",
+            "type": "number",
+            "description": "Gross annual rent as % of price"
+          },
+          {
+            "name": "after_charge_pct",
+            "type": "number",
+            "description": "Rent after service charge as % of price"
+          },
+          {
+            "name": "ten_month_cash_pct",
+            "type": "number",
+            "description": "After-charge yield less two months of gross rent, % of price"
+          },
+          {
+            "name": "debt_pct",
+            "type": "number",
+            "description": "Annual payments as % of price at 60% financed, 25 years, 6% rate"
+          },
+          {
+            "name": "balance_full_aed_per_million",
+            "type": "number",
+            "description": "Full rent less service charge and payments per AED 1 million price"
+          },
+          {
+            "name": "balance_ten_aed_per_million",
+            "type": "number",
+            "description": "Ten months of rent less annual service charge and payments per AED 1 million price"
+          },
+          {
+            "name": "max_lost_months",
+            "type": "number",
+            "description": "Lost rent in equivalent months at cash parity, blank for existing shortfall"
+          },
+          {
+            "name": "rate_full_pct",
+            "type": "number",
+            "description": "Annual break-even rate with full rent, 60% financed over 25 years"
+          },
+          {
+            "name": "rate_ten_pct",
+            "type": "number",
+            "description": "Annual break-even rate with ten months of rent on same terms"
+          },
+          {
+            "name": "max_ltv_ten_pct",
+            "type": "number",
+            "description": "Arithmetic loan share ceiling with ten months of rent at 6% over 25 years, %"
+          }
+        ]
+      }
+    },
+    {
+      "name": "rates",
+      "path": "rates.csv",
+      "format": "csv"
+    },
+    {
+      "name": "samples",
+      "path": "samples.csv",
+      "format": "csv"
+    },
+    {
+      "name": "scenarios",
+      "path": "scenarios.csv",
+      "format": "csv"
+    }
+  ]
+}

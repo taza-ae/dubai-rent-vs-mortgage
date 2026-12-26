@@ -1,0 +1,937 @@
+area,ltv_pct,years,months_lost,cash_pct,break_even_rate_pct
+Dubai Silicon Oasis,50,15,0,7.01,11.50226
+Dubai Silicon Oasis,50,15,1,6.303333,9.60476
+Dubai Silicon Oasis,50,15,2,5.596667,7.60129
+Dubai Silicon Oasis,50,15,3,4.89,5.46071
+Dubai Silicon Oasis,50,20,0,7.01,12.95447
+Dubai Silicon Oasis,50,20,1,6.303333,11.26897
+Dubai Silicon Oasis,50,20,2,5.596667,9.5099
+Dubai Silicon Oasis,50,20,3,4.89,7.65342
+Dubai Silicon Oasis,50,25,0,7.01,13.5354
+Dubai Silicon Oasis,50,25,1,6.303333,11.96387
+Dubai Silicon Oasis,50,25,2,5.596667,10.34
+Dubai Silicon Oasis,50,25,3,4.89,8.64468
+Dubai Silicon Oasis,60,15,0,7.01,8.30961
+Dubai Silicon Oasis,60,15,1,6.303333,6.57912
+Dubai Silicon Oasis,60,15,2,5.596667,4.73998
+Dubai Silicon Oasis,60,15,3,4.89,2.76145
+Dubai Silicon Oasis,60,20,0,7.01,10.12941
+Dubai Silicon Oasis,60,20,1,6.303333,8.62047
+Dubai Silicon Oasis,60,20,2,5.596667,7.03356
+Dubai Silicon Oasis,60,20,3,4.89,5.34508
+Dubai Silicon Oasis,60,25,0,7.01,10.90997
+Dubai Silicon Oasis,60,25,1,6.303333,9.5254
+Dubai Silicon Oasis,60,25,2,5.596667,8.08288
+Dubai Silicon Oasis,60,25,3,4.89,6.56328
+Dubai Silicon Oasis,65,15,0,7.01,6.99803
+Dubai Silicon Oasis,65,15,1,6.303333,5.33056
+Dubai Silicon Oasis,65,15,2,5.596667,3.55368
+Dubai Silicon Oasis,65,15,3,4.89,1.63686
+Dubai Silicon Oasis,65,20,0,7.01,8.98432
+Dubai Silicon Oasis,65,20,1,6.303333,7.54129
+Dubai Silicon Oasis,65,20,2,5.596667,6.01889
+Dubai Silicon Oasis,65,20,3,4.89,4.39365
+Dubai Silicon Oasis,65,25,0,7.01,9.85811
+Dubai Silicon Oasis,65,25,1,6.303333,8.54289
+Dubai Silicon Oasis,65,25,2,5.596667,7.16783
+Dubai Silicon Oasis,65,25,3,4.89,5.71384
+Dubai Studio City,50,15,0,6.96,11.37098
+Dubai Studio City,50,15,1,6.2725,9.51975
+Dubai Studio City,50,15,2,5.585,7.56717
+Dubai Studio City,50,15,3,4.8975,5.48429
+Dubai Studio City,50,20,0,6.96,12.83724
+Dubai Studio City,50,20,1,6.2725,11.1939
+Dubai Studio City,50,20,2,5.585,9.48012
+Dubai Studio City,50,20,3,4.8975,7.67374
+Dubai Studio City,50,25,0,6.96,13.42561
+Dubai Studio City,50,25,1,6.2725,11.89423
+Dubai Studio City,50,25,2,5.585,10.31266
+Dubai Studio City,50,25,3,4.8975,8.66313
+Dubai Studio City,60,15,0,6.96,8.19024
+Dubai Studio City,60,15,1,6.2725,6.50133
+Dubai Studio City,60,15,2,5.585,4.70854
+Dubai Studio City,60,15,3,4.8975,2.78332
+Dubai Studio City,60,20,0,6.96,10.02482
+Dubai Studio City,60,20,1,6.2725,8.553
+Dubai Studio City,60,20,2,5.585,7.00659
+Dubai Studio City,60,20,3,4.8975,5.36364
+Dubai Studio City,60,25,0,6.96,10.8136
+Dubai Studio City,60,25,1,6.2725,9.46378
+Dubai Studio City,60,25,2,5.585,8.05848
+Dubai Studio City,60,25,3,4.8975,6.5799
+Dubai Studio City,65,15,0,6.96,6.88314
+Dubai Studio City,65,15,1,6.2725,5.25549
+Dubai Studio City,65,15,2,5.585,3.52327
+Dubai Studio City,65,15,3,4.8975,1.65808
+Dubai Studio City,65,20,0,6.96,8.88445
+Dubai Studio City,65,20,1,6.2725,7.47666
+Dubai Studio City,65,20,2,5.585,5.99297
+Dubai Studio City,65,20,3,4.8975,4.41154
+Dubai Studio City,65,25,0,6.96,9.76671
+Dubai Studio City,65,25,1,6.2725,8.48426
+Dubai Studio City,65,25,2,5.585,7.14453
+Dubai Studio City,65,25,3,4.8975,5.72977
+Production City,50,15,0,6.83,11.02764
+Production City,50,15,1,6.125,9.11021
+Production City,50,15,2,5.42,7.08047
+Production City,50,15,3,4.715,4.90461
+Production City,50,20,0,6.83,12.53109
+Production City,50,20,1,6.125,10.83279
+Production City,50,20,2,5.42,9.05604
+Production City,50,20,3,4.715,7.17492
+Production City,50,25,0,6.83,13.13925
+Production City,50,25,1,6.125,11.55965
+Production City,50,25,2,5.42,9.92378
+Production City,50,25,3,4.715,8.21081
+Production City,60,15,0,6.83,7.8778
+Production City,60,15,1,6.125,6.12628
+Production City,60,15,2,5.42,4.25986
+Production City,60,15,3,4.715,2.2452
+Production City,60,20,0,6.83,9.75143
+Production City,60,20,1,6.125,8.22815
+Production City,60,20,2,5.42,6.62208
+Production City,60,20,3,4.715,4.90758
+Production City,60,25,0,6.83,10.56197
+Production City,60,25,1,6.125,9.16747
+Production City,60,25,2,5.42,7.71112
+Production City,60,25,3,4.715,6.17208
+Production City,65,15,0,6.83,6.58235
+Production City,65,15,1,6.125,4.89349
+Production City,65,15,2,5.42,3.08903
+Production City,65,15,3,4.715,1.13583
+Production City,65,20,0,6.83,8.62327
+Production City,65,20,1,6.125,7.16537
+Production City,65,20,2,5.42,5.62333
+Production City,65,20,3,4.715,3.97164
+Production City,65,25,0,6.83,9.52796
+Production City,65,25,1,6.125,8.20217
+Production City,65,25,2,5.42,6.81263
+Production City,65,25,3,4.715,5.33862
+Dubailand Residence Complex,50,15,0,6.77,10.86818
+Dubailand Residence Complex,50,15,1,6.069167,8.95393
+Dubailand Residence Complex,50,15,2,5.368333,6.92647
+Dubailand Residence Complex,50,15,3,4.6675,4.75164
+Dubailand Residence Complex,50,20,0,6.77,12.38912
+Dubailand Residence Complex,50,20,1,6.069167,10.69522
+Dubailand Residence Complex,50,20,2,5.368333,8.9221
+Dubailand Residence Complex,50,20,3,4.6675,7.04357
+Dubailand Residence Complex,50,25,0,6.77,13.00661
+Dubailand Residence Complex,50,25,1,6.069167,11.43237
+Dubailand Residence Complex,50,25,2,5.368333,9.80117
+Dubailand Residence Complex,50,25,3,4.6675,8.09194
+Dubailand Residence Complex,60,15,0,6.77,7.73257
+Dubailand Residence Complex,60,15,1,6.069167,5.98302
+Dubailand Residence Complex,60,15,2,5.368333,4.11774
+Dubailand Residence Complex,60,15,3,4.6675,2.10303
+Dubailand Residence Complex,60,20,0,6.77,9.62452
+Dubailand Residence Complex,60,20,1,6.069167,8.10425
+Dubailand Residence Complex,60,20,2,5.368333,6.50049
+Dubailand Residence Complex,60,20,3,4.6675,4.78733
+Dubailand Residence Complex,60,25,0,6.77,10.4453
+Dubailand Residence Complex,60,25,1,6.069167,9.05462
+Dubailand Residence Complex,60,25,2,5.368333,7.60144
+Dubailand Residence Complex,60,25,3,4.6675,6.06473
+Dubailand Residence Complex,65,15,0,6.77,6.44249
+Dubailand Residence Complex,65,15,1,6.069167,4.75516
+Dubailand Residence Complex,65,15,2,5.368333,2.95143
+Dubailand Residence Complex,65,15,3,4.6675,0.99779
+Dubailand Residence Complex,65,20,0,6.77,8.50198
+Dubailand Residence Complex,65,20,1,6.069167,7.0466
+Dubailand Residence Complex,65,20,2,5.368333,5.50638
+Dubailand Residence Complex,65,20,3,4.6675,3.85558
+Dubailand Residence Complex,65,25,0,6.77,9.41721
+Dubailand Residence Complex,65,25,1,6.069167,8.09467
+Dubailand Residence Complex,65,25,2,5.368333,6.70778
+Dubailand Residence Complex,65,25,3,4.6675,5.23558
+Dubai Sports City,50,15,0,6.75,10.81489
+Dubai Sports City,50,15,1,6.055,8.91416
+Dubai Sports City,50,15,2,5.36,6.90155
+Dubai Sports City,50,15,3,4.665,4.74357
+Dubai Sports City,50,20,0,6.75,12.3417
+Dubai Sports City,50,20,1,6.055,10.66024
+Dubai Sports City,50,20,2,5.36,8.90045
+Dubai Sports City,50,20,3,4.665,7.03664
+Dubai Sports City,50,25,0,6.75,12.96233
+Dubai Sports City,50,25,1,6.055,11.40002
+Dubai Sports City,50,25,2,5.36,9.78135
+Dubai Sports City,50,25,3,4.665,8.08567
+Dubai Sports City,60,15,0,6.75,7.68401
+Dubai Sports City,60,15,1,6.055,5.94656
+Dubai Sports City,60,15,2,5.36,4.09474
+Dubai Sports City,60,15,3,4.665,2.09552
+Dubai Sports City,60,20,0,6.75,9.58212
+Dubai Sports City,60,20,1,6.055,8.07273
+Dubai Sports City,60,20,2,5.36,6.48082
+Dubai Sports City,60,20,3,4.665,4.78098
+Dubai Sports City,60,25,0,6.75,10.40634
+Dubai Sports City,60,25,1,6.055,9.02592
+Dubai Sports City,60,25,2,5.36,7.58371
+Dubai Sports City,60,25,3,4.665,6.05906
+Dubai Sports City,65,15,0,6.75,6.39571
+Dubai Sports City,65,15,1,6.055,4.71995
+Dubai Sports City,65,15,2,5.36,2.92916
+Dubai Sports City,65,15,3,4.665,0.9905
+Dubai Sports City,65,20,0,6.75,8.46145
+Dubai Sports City,65,20,1,6.055,7.01637
+Dubai Sports City,65,20,2,5.36,5.48746
+Dubai Sports City,65,20,3,4.665,3.84945
+Dubai Sports City,65,25,0,6.75,9.38022
+Dubai Sports City,65,25,1,6.055,8.06733
+Dubai Sports City,65,25,2,5.36,6.69083
+Dubai Sports City,65,25,3,4.665,5.23015
+International City 3,50,15,0,6.68,10.62777
+International City 3,50,15,1,5.994167,8.74287
+International City 3,50,15,2,5.308333,6.74662
+International City 3,50,15,3,4.6225,4.6059
+International City 3,50,20,0,6.68,12.17532
+International City 3,50,20,1,5.994167,10.50964
+International City 3,50,20,2,5.308333,8.76585
+International City 3,50,20,3,4.6225,6.91854
+International City 3,50,25,0,6.68,12.80708
+International City 3,50,25,1,5.994167,11.26084
+International City 3,50,25,2,5.308333,9.65825
+International City 3,50,25,3,4.6225,7.97887
+International City 3,60,15,0,6.68,7.51347
+International City 3,60,15,1,5.994167,5.78943
+International City 3,60,15,2,5.308333,3.95167
+International City 3,60,15,3,4.6225,1.96751
+International City 3,60,20,0,6.68,9.43327
+International City 3,60,20,1,5.994167,7.93699
+International City 3,60,20,2,5.308333,6.35854
+International City 3,60,20,3,4.6225,4.67278
+International City 3,60,25,0,6.68,10.26965
+International City 3,60,25,1,5.994167,8.9024
+International City 3,60,25,2,5.308333,7.4735
+International City 3,60,25,3,4.6225,5.96255
+International City 3,65,15,0,6.68,6.23141
+International City 3,65,15,1,5.994167,4.56819
+International City 3,65,15,2,5.308333,2.79061
+International City 3,65,15,3,4.6225,0.86619
+International City 3,65,20,0,6.68,8.31914
+International City 3,65,20,1,5.994167,6.8862
+International City 3,65,20,2,5.308333,5.36982
+International City 3,65,20,3,4.6225,3.745
+International City 3,65,25,0,6.68,9.25041
+International City 3,65,25,1,5.994167,7.94964
+International City 3,65,25,2,5.308333,6.58544
+International City 3,65,25,3,4.6225,5.13749
+Arjan,50,15,0,6.58,10.35889
+Arjan,50,15,1,5.934167,8.57308
+Arjan,50,15,2,5.288333,6.68643
+Arjan,50,15,3,4.6425,4.67077
+Arjan,50,20,0,6.58,11.93656
+Arjan,50,20,1,5.934167,10.36051
+Arjan,50,20,2,5.288333,8.71359
+Arjan,50,20,3,4.6425,6.97418
+Arjan,50,25,0,6.58,12.58453
+Arjan,50,25,1,5.934167,11.12313
+Arjan,50,25,2,5.288333,9.61048
+Arjan,50,25,3,4.6425,8.02918
+Arjan,60,15,0,6.58,7.2682
+Arjan,60,15,1,5.934167,5.63359
+Arjan,60,15,2,5.288333,3.89607
+Arjan,60,15,3,4.6425,2.02784
+Arjan,60,20,0,6.58,9.21947
+Arjan,60,20,1,5.934167,7.80249
+Arjan,60,20,2,5.288333,6.31105
+Arjan,60,20,3,4.6425,4.72376
+Arjan,60,25,0,6.58,10.07352
+Arjan,60,25,1,5.934167,8.7801
+Arjan,60,25,2,5.288333,7.43072
+Arjan,60,25,3,4.6425,6.00802
+Arjan,65,15,0,6.58,5.99506
+Arjan,65,15,1,5.934167,4.41764
+Arjan,65,15,2,5.288333,2.73675
+Arjan,65,15,3,4.6425,0.92478
+Arjan,65,20,0,6.58,8.11465
+Arjan,65,20,1,5.934167,6.75717
+Arjan,65,20,2,5.288333,5.32412
+Arjan,65,20,3,4.6425,3.79422
+Arjan,65,25,0,6.58,9.06409
+Arjan,65,25,1,5.934167,7.83307
+Arjan,65,25,2,5.288333,6.54452
+Arjan,65,25,3,4.6425,5.18114
+Jumeirah Village Triangle,50,15,0,6.6,10.41281
+Jumeirah Village Triangle,50,15,1,5.9325,8.56835
+Jumeirah Village Triangle,50,15,2,5.265,6.61605
+Jumeirah Village Triangle,50,15,3,4.5975,4.52458
+Jumeirah Village Triangle,50,20,0,6.6,11.98442
+Jumeirah Village Triangle,50,20,1,5.9325,10.35636
+Jumeirah Village Triangle,50,20,2,5.265,8.65251
+Jumeirah Village Triangle,50,20,3,4.5975,6.84881
+Jumeirah Village Triangle,50,25,0,6.6,12.62911
+Jumeirah Village Triangle,50,25,1,5.9325,11.1193
+Jumeirah Village Triangle,50,25,2,5.265,9.55467
+Jumeirah Village Triangle,50,25,3,4.5975,7.91585
+Jumeirah Village Triangle,60,15,0,6.6,7.31741
+Jumeirah Village Triangle,60,15,1,5.9325,5.62925
+Jumeirah Village Triangle,60,15,2,5.265,3.83105
+Jumeirah Village Triangle,60,15,3,4.5975,1.89187
+Jumeirah Village Triangle,60,20,0,6.6,9.26234
+Jumeirah Village Triangle,60,20,1,5.9325,7.79874
+Jumeirah Village Triangle,60,20,2,5.265,6.25552
+Jumeirah Village Triangle,60,20,3,4.5975,4.60888
+Jumeirah Village Triangle,60,25,0,6.6,10.11283
+Jumeirah Village Triangle,60,25,1,5.9325,8.7767
+Jumeirah Village Triangle,60,25,2,5.265,7.38072
+Jumeirah Village Triangle,60,25,3,4.5975,5.90557
+Jumeirah Village Triangle,65,15,0,6.6,6.04248
+Jumeirah Village Triangle,65,15,1,5.9325,4.41344
+Jumeirah Village Triangle,65,15,2,5.265,2.67377
+Jumeirah Village Triangle,65,15,3,4.5975,0.79272
+Jumeirah Village Triangle,65,20,0,6.6,8.15566
+Jumeirah Village Triangle,65,20,1,5.9325,6.75358
+Jumeirah Village Triangle,65,20,2,5.265,5.27068
+Jumeirah Village Triangle,65,20,3,4.5975,3.6833
+Jumeirah Village Triangle,65,25,0,6.6,9.10144
+Jumeirah Village Triangle,65,25,1,5.9325,7.82982
+Jumeirah Village Triangle,65,25,2,5.265,6.49668
+Jumeirah Village Triangle,65,25,3,4.5975,5.08278
+International City,50,15,0,6.58,10.35889
+International City,50,15,1,5.8875,8.44042
+International City,50,15,2,5.195,6.4039
+International City,50,15,3,4.5025,4.21319
+International City,50,20,0,6.58,11.93656
+International City,50,20,1,5.8875,10.2441
+International City,50,20,2,5.195,8.46854
+International City,50,20,3,4.5025,6.58214
+International City,50,25,0,6.58,12.58453
+International City,50,25,1,5.8875,11.01572
+International City,50,25,2,5.195,9.38669
+International City,50,25,3,4.5025,7.67508
+International City,60,15,0,6.58,7.2682
+International City,60,15,1,5.8875,5.51177
+International City,60,15,2,5.195,3.63495
+International City,60,15,3,4.5025,1.60204
+International City,60,20,0,6.58,9.21947
+International City,60,20,1,5.8875,7.69743
+International City,60,20,2,5.195,6.08818
+International City,60,20,3,4.5025,4.36429
+International City,60,25,0,6.58,10.07352
+International City,60,25,1,5.8875,8.68465
+International City,60,25,2,5.195,7.23014
+International City,60,25,3,4.5025,5.6877
+International City,65,15,0,6.58,5.99506
+International City,65,15,1,5.8875,4.29993
+International City,65,15,2,5.195,2.48377
+International City,65,15,3,4.5025,0.51114
+International City,65,20,0,6.58,8.11465
+International City,65,20,1,5.8875,6.65637
+International City,65,20,2,5.195,5.10961
+International City,65,20,3,4.5025,3.44707
+International City,65,25,0,6.58,9.06409
+International City,65,25,1,5.8875,7.74206
+International City,65,25,2,5.195,6.3526
+International City,65,25,3,4.5025,4.8735
+Liwan,50,15,0,6.49,10.11525
+Liwan,50,15,1,5.824167,8.25952
+Liwan,50,15,2,5.158333,6.29216
+Liwan,50,15,3,4.4925,4.18019
+Liwan,50,20,0,6.49,11.72055
+Liwan,50,20,1,5.824167,10.08552
+Liwan,50,20,2,5.158333,8.37173
+Liwan,50,20,3,4.4925,6.5539
+Liwan,50,25,0,6.49,12.38345
+Liwan,50,25,1,5.824167,10.86952
+Liwan,50,25,2,5.158333,9.29837
+Liwan,50,25,3,4.4925,7.64961
+Liwan,60,15,0,6.49,7.04577
+Liwan,60,15,1,5.824167,5.34558
+Liwan,60,15,2,5.158333,3.5316
+Liwan,60,15,3,4.4925,1.57131
+Liwan,60,20,0,6.49,9.02585
+Liwan,60,20,1,5.824167,7.55422
+Liwan,60,20,2,5.158333,6.00007
+Liwan,60,20,3,4.4925,4.33837
+Liwan,60,25,0,6.49,9.89613
+Liwan,60,25,1,5.824167,8.55463
+Liwan,60,25,2,5.158333,7.15091
+Liwan,60,25,3,4.4925,5.66464
+Liwan,65,15,0,6.49,5.78063
+Liwan,65,15,1,5.824167,4.1393
+Liwan,65,15,2,5.158333,2.38362
+Liwan,65,15,3,4.4925,0.48128
+Liwan,65,20,0,6.49,7.92939
+Liwan,65,20,1,5.824167,6.51893
+Liwan,65,20,2,5.158333,5.02477
+Liwan,65,20,3,4.4925,3.42204
+Liwan,65,25,0,6.49,8.89549
+Liwan,65,25,1,5.824167,7.61807
+Liwan,65,25,2,5.158333,6.27676
+Liwan,65,25,3,4.4925,4.85134
+Al Furjan,50,15,0,6.38,9.81529
+Al Furjan,50,15,1,5.758333,8.07043
+Al Furjan,50,15,2,5.136667,6.22592
+Al Furjan,50,15,3,4.515,4.25438
+Al Furjan,50,20,0,6.38,11.45504
+Al Furjan,50,20,1,5.758333,9.91992
+Al Furjan,50,20,2,5.136667,8.31438
+Al Furjan,50,20,3,4.515,6.61739
+Al Furjan,50,25,0,6.38,12.13662
+Al Furjan,50,25,1,5.758333,10.717
+Al Furjan,50,25,2,5.136667,9.24608
+Al Furjan,50,25,3,4.515,7.70688
+Al Furjan,60,15,0,6.38,6.77167
+Al Furjan,60,15,1,5.758333,5.17174
+Al Furjan,60,15,2,5.136667,3.47032
+Al Furjan,60,15,3,4.515,1.6404
+Al Furjan,60,20,0,6.38,8.7876
+Al Furjan,60,20,1,5.758333,7.40458
+Al Furjan,60,20,2,5.136667,5.94785
+Al Furjan,60,20,3,4.515,4.39663
+Al Furjan,60,25,0,6.38,9.67813
+Al Furjan,60,25,1,5.758333,8.41889
+Al Furjan,60,25,2,5.136667,7.10398
+Al Furjan,60,25,3,4.515,5.7165
+Al Furjan,65,15,0,6.38,5.5163
+Al Furjan,65,15,1,5.758333,3.97125
+Al Furjan,65,15,2,5.136667,2.32424
+Al Furjan,65,15,3,4.515,0.54841
+Al Furjan,65,20,0,6.38,7.70133
+Al Furjan,65,20,1,5.758333,6.37527
+Al Furjan,65,20,2,5.136667,4.97448
+Al Furjan,65,20,3,4.515,3.47832
+Al Furjan,65,25,0,6.38,8.68819
+Al Furjan,65,25,1,5.758333,7.48857
+Al Furjan,65,25,2,5.136667,6.23184
+Al Furjan,65,25,3,4.515,4.90117
+Jumeirah Village Circle,50,15,0,6.15,9.17996
+Jumeirah Village Circle,50,15,1,5.530833,7.40824
+Jumeirah Village Circle,50,15,2,4.911667,5.52877
+Jumeirah Village Circle,50,15,3,4.2925,3.51087
+Jumeirah Village Circle,50,20,0,6.15,10.89423
+Jumeirah Village Circle,50,20,1,5.530833,9.3415
+Jumeirah Village Circle,50,20,2,4.911667,7.71209
+Jumeirah Village Circle,50,20,3,4.2925,5.98241
+Jumeirah Village Circle,50,25,0,6.15,11.61653
+Jumeirah Village Circle,50,25,1,5.530833,10.18544
+Jumeirah Village Circle,50,25,2,4.911667,8.69796
+Jumeirah Village Circle,50,25,3,4.2925,7.13503
+Jumeirah Village Circle,60,15,0,6.15,6.19019
+Jumeirah Village Circle,60,15,1,5.530833,4.56211
+Jumeirah Village Circle,60,15,2,4.911667,2.82457
+Jumeirah Village Circle,60,15,3,4.2925,0.94732
+Jumeirah Village Circle,60,20,0,6.15,8.28345
+Jumeirah Village Circle,60,20,1,5.530833,6.88099
+Jumeirah Village Circle,60,20,2,4.911667,5.39865
+Jumeirah Village Circle,60,20,3,4.2925,3.81316
+Jumeirah Village Circle,60,25,0,6.15,9.21788
+Jumeirah Village Circle,60,25,1,5.530833,7.94492
+Jumeirah Village Circle,60,25,2,4.911667,6.61126
+Jumeirah Village Circle,60,25,3,4.2925,5.19794
+Jumeirah Village Circle,65,15,0,6.15,4.95519
+Jumeirah Village Circle,65,15,1,5.530833,3.38158
+Jumeirah Village Circle,65,15,2,4.911667,1.6981
+Jumeirah Village Circle,65,15,3,4.2925,
+Jumeirah Village Circle,65,20,0,6.15,7.21838
+Jumeirah Village Circle,65,20,1,5.530833,5.87226
+Jumeirah Village Circle,65,20,2,4.911667,4.44531
+Jumeirah Village Circle,65,20,3,4.2925,2.91436
+Jumeirah Village Circle,65,25,0,6.15,8.25017
+Jumeirah Village Circle,65,25,1,5.530833,7.03606
+Jumeirah Village Circle,65,25,2,4.911667,5.75983
+Jumeirah Village Circle,65,25,3,4.2925,4.40264
+Meydan One,50,15,0,6.04,8.87201
+Meydan One,50,15,1,5.453333,7.17942
+Meydan One,50,15,2,4.866667,5.38722
+Meydan One,50,15,3,4.28,3.46843
+Meydan One,50,20,0,6.04,10.62316
+Meydan One,50,20,1,5.453333,9.14216
+Meydan One,50,20,2,4.866667,7.59009
+Meydan One,50,20,3,4.28,5.94624
+Meydan One,50,25,0,6.04,11.36574
+Meydan One,50,25,1,5.453333,10.00267
+Meydan One,50,25,2,4.866667,8.58719
+Meydan One,50,25,3,4.28,7.10253
+Meydan One,60,15,0,6.04,5.9079
+Meydan One,60,15,1,5.453333,4.35114
+Meydan One,60,15,2,4.866667,2.69328
+Meydan One,60,15,3,4.28,0.90771
+Meydan One,60,20,0,6.04,8.03932
+Meydan One,60,20,1,5.453333,6.70022
+Meydan One,60,20,2,4.866667,5.28723
+Meydan One,60,20,3,4.28,3.77988
+Meydan One,60,25,0,6.04,8.99551
+Meydan One,60,25,1,5.453333,7.78164
+Meydan One,60,25,2,4.866667,6.5115
+Meydan One,60,25,3,4.28,5.16842
+Meydan One,65,15,0,6.04,4.68261
+Meydan One,65,15,1,5.453333,3.17739
+Meydan One,65,15,2,4.866667,1.57072
+Meydan One,65,15,3,4.28,
+Meydan One,65,20,0,6.04,6.98434
+Meydan One,65,20,1,5.453333,5.69848
+Meydan One,65,20,2,4.866667,4.33788
+Meydan One,65,20,3,4.28,2.88218
+Meydan One,65,25,0,6.04,8.03836
+Meydan One,65,25,1,5.453333,6.88004
+Meydan One,65,25,2,4.866667,5.6642
+Meydan One,65,25,3,4.28,4.37423
+Majan,50,15,0,5.97,8.67459
+Majan,50,15,1,5.36,6.90155
+Majan,50,15,2,4.75,5.01675
+Majan,50,15,3,4.14,2.9879
+Majan,50,20,0,5.97,10.44965
+Majan,50,20,1,5.36,8.90045
+Majan,50,20,2,4.75,7.27129
+Majan,50,20,3,4.14,5.53738
+Majan,50,25,0,5.97,11.20543
+Majan,50,25,1,5.36,9.78135
+Majan,50,25,2,4.75,8.29809
+Majan,50,25,3,4.14,6.73556
+Majan,60,15,0,5.97,5.72677
+Majan,60,15,1,5.36,4.09474
+Majan,60,15,2,4.75,2.34938
+Majan,60,15,3,4.14,0.45886
+Majan,60,20,0,5.97,7.88289
+Majan,60,20,1,5.36,6.48082
+Majan,60,20,2,4.75,4.99577
+Majan,60,20,3,4.14,3.40324
+Majan,60,25,0,5.97,8.8532
+Majan,60,25,1,5.36,7.58371
+Majan,60,25,2,4.75,6.25085
+Majan,60,25,3,4.14,4.8347
+Majan,65,15,0,5.97,4.50766
+Majan,65,15,1,5.36,2.92916
+Majan,65,15,2,4.75,1.23697
+Majan,65,15,3,4.14,
+Majan,65,20,0,5.97,6.83431
+Majan,65,20,1,5.36,5.48746
+Majan,65,20,2,4.75,4.05674
+Majan,65,20,3,4.14,2.51777
+Majan,65,25,0,5.97,7.90274
+Majan,65,25,1,5.36,6.69083
+Majan,65,25,2,4.75,5.4142
+Majan,65,25,3,4.14,4.05303
+Dubai South Residential District,50,15,0,5.96,8.64629
+Dubai South Residential District,50,15,1,5.3375,6.83418
+Dubai South Residential District,50,15,2,4.715,4.90461
+Dubai South Residential District,50,15,3,4.0925,2.82263
+Dubai South Residential District,50,20,0,5.96,10.4248
+Dubai South Residential District,50,20,1,5.3375,8.8419
+Dubai South Residential District,50,20,2,4.715,7.17492
+Dubai South Residential District,50,20,3,4.0925,5.39701
+Dubai South Residential District,50,25,0,5.96,11.18248
+Dubai South Residential District,50,25,1,5.3375,9.7278
+Dubai South Residential District,50,25,2,4.715,8.21081
+Dubai South Residential District,50,25,3,4.0925,6.60979
+Dubai South Residential District,60,15,0,5.96,5.7008
+Dubai South Residential District,60,15,1,5.3375,4.03254
+Dubai South Residential District,60,15,2,4.715,2.2452
+Dubai South Residential District,60,15,3,4.0925,0.30433
+Dubai South Residential District,60,20,0,5.96,7.86048
+Dubai South Residential District,60,20,1,5.3375,6.42764
+Dubai South Residential District,60,20,2,4.715,4.90758
+Dubai South Residential District,60,20,3,4.0925,3.27378
+Dubai South Residential District,60,25,0,5.96,8.83282
+Dubai South Residential District,60,25,1,5.3375,7.53577
+Dubai South Residential District,60,25,2,4.715,6.17208
+Dubai South Residential District,60,25,3,4.0925,4.72017
+Dubai South Residential District,65,15,0,5.96,4.48257
+Dubai South Residential District,65,15,1,5.3375,2.86892
+Dubai South Residential District,65,15,2,4.715,1.13583
+Dubai South Residential District,65,15,3,4.0925,
+Dubai South Residential District,65,20,0,5.96,6.81281
+Dubai South Residential District,65,20,1,5.3375,5.43631
+Dubai South Residential District,65,20,2,4.715,3.97164
+Dubai South Residential District,65,20,3,4.0925,2.39246
+Dubai South Residential District,65,25,0,5.96,7.88332
+Dubai South Residential District,65,25,1,5.3375,6.64499
+Dubai South Residential District,65,25,2,4.715,5.33862
+Dubai South Residential District,65,25,3,4.0925,3.94272
+Town Square,50,15,0,5.9,8.476
+Town Square,50,15,1,5.305833,6.73911
+Town Square,50,15,2,4.711667,4.8939
+Town Square,50,15,3,4.1175,2.90976
+Town Square,50,20,0,5.9,10.27532
+Town Square,50,20,1,5.305833,8.75932
+Town Square,50,20,2,4.711667,7.16573
+Town Square,50,20,3,4.1175,5.47099
+Town Square,50,25,0,5.9,11.04452
+Town Square,50,25,1,5.305833,9.65228
+Town Square,50,25,2,4.711667,8.20249
+Town Square,50,25,3,4.1175,6.67607
+Town Square,60,15,0,5.9,5.54446
+Town Square,60,15,1,5.305833,3.94473
+Town Square,60,15,2,4.711667,2.23525
+Town Square,60,15,3,4.1175,0.3858
+Town Square,60,20,0,5.9,7.72561
+Town Square,60,20,1,5.305833,6.35261
+Town Square,60,20,2,4.711667,4.89917
+Town Square,60,20,3,4.1175,3.34203
+Town Square,60,25,0,5.9,8.71025
+Town Square,60,25,1,5.305833,7.46816
+Town Square,60,25,2,4.711667,6.16456
+Town Square,60,25,3,4.1175,4.78053
+Town Square,65,15,0,5.9,4.33151
+Town Square,65,15,1,5.305833,2.78388
+Town Square,65,15,2,4.711667,1.12617
+Town Square,65,15,3,4.1175,
+Town Square,65,20,0,5.9,6.68341
+Town Square,65,20,1,5.305833,5.36411
+Town Square,65,20,2,4.711667,3.96352
+Town Square,65,20,3,4.1175,2.45852
+Town Square,65,25,0,5.9,7.76647
+Town Square,65,25,1,5.305833,6.58033
+Town Square,65,25,2,4.711667,5.3314
+Town Square,65,25,3,4.1175,4.00087
+Jumeirah Lakes Towers,50,15,0,5.8,8.19024
+Jumeirah Lakes Towers,50,15,1,5.225,6.49501
+Jumeirah Lakes Towers,50,15,2,4.65,4.69506
+Jumeirah Lakes Towers,50,15,3,4.075,2.76145
+Jumeirah Lakes Towers,50,20,0,5.8,10.02482
+Jumeirah Lakes Towers,50,20,1,5.225,8.54752
+Jumeirah Lakes Towers,50,20,2,4.65,6.99502
+Jumeirah Lakes Towers,50,20,3,4.075,5.34508
+Jumeirah Lakes Towers,50,25,0,5.8,10.8136
+Jumeirah Lakes Towers,50,25,1,5.225,9.45878
+Jumeirah Lakes Towers,50,25,2,4.65,8.04802
+Jumeirah Lakes Towers,50,25,3,4.075,6.56328
+Jumeirah Lakes Towers,60,15,0,5.8,5.28189
+Jumeirah Lakes Towers,60,15,1,5.225,3.71918
+Jumeirah Lakes Towers,60,15,2,4.65,2.05043
+Jumeirah Lakes Towers,60,15,3,4.075,0.2471
+Jumeirah Lakes Towers,60,20,0,5.8,7.49938
+Jumeirah Lakes Towers,60,20,1,5.225,6.16004
+Jumeirah Lakes Towers,60,20,2,4.65,4.74285
+Jumeirah Lakes Towers,60,20,3,4.075,3.22586
+Jumeirah Lakes Towers,60,25,0,5.8,8.50487
+Jumeirah Lakes Towers,60,25,1,5.225,7.29478
+Jumeirah Lakes Towers,60,25,2,4.65,6.02505
+Jumeirah Lakes Towers,60,25,3,4.075,4.6778
+Jumeirah Lakes Towers,65,15,0,5.8,4.07774
+Jumeirah Lakes Towers,65,15,1,5.225,2.56539
+Jumeirah Lakes Towers,65,15,2,4.65,0.94671
+Jumeirah Lakes Towers,65,15,3,4.075,
+Jumeirah Lakes Towers,65,20,0,5.8,6.46629
+Jumeirah Lakes Towers,65,20,1,5.225,5.17878
+Jumeirah Lakes Towers,65,20,2,4.65,3.81265
+Jumeirah Lakes Towers,65,20,3,4.075,2.34607
+Jumeirah Lakes Towers,65,25,0,5.8,7.5706
+Jumeirah Lakes Towers,65,25,1,5.225,6.41446
+Jumeirah Lakes Towers,65,25,2,4.65,5.19749
+Jumeirah Lakes Towers,65,25,3,4.075,3.90191
+DAMAC Hills,50,15,0,5.85,8.33343
+DAMAC Hills,50,15,1,5.23,6.51017
+DAMAC Hills,50,15,2,4.61,4.56527
+DAMAC Hills,50,15,3,3.99,2.46196
+DAMAC Hills,50,20,0,5.85,10.15029
+DAMAC Hills,50,20,1,5.23,8.56067
+DAMAC Hills,50,20,2,4.61,6.8837
+DAMAC Hills,50,20,3,3.99,5.09112
+DAMAC Hills,50,25,0,5.85,10.92922
+DAMAC Hills,50,25,1,5.23,9.47078
+DAMAC Hills,50,25,2,4.61,7.94738
+DAMAC Hills,50,25,3,3.99,6.33607
+DAMAC Hills,60,15,0,5.85,5.41349
+DAMAC Hills,60,15,1,5.23,3.73319
+DAMAC Hills,60,15,2,4.61,1.92972
+DAMAC Hills,60,15,3,3.99,
+DAMAC Hills,60,20,0,5.85,7.61273
+DAMAC Hills,60,20,1,5.23,6.172
+DAMAC Hills,60,20,2,4.61,4.64085
+DAMAC Hills,60,20,3,3.99,2.99139
+DAMAC Hills,60,25,0,5.85,8.60773
+DAMAC Hills,60,25,1,5.23,7.30554
+DAMAC Hills,60,25,2,4.61,5.93408
+DAMAC Hills,60,25,3,3.99,4.47063
+DAMAC Hills,65,15,0,5.85,4.20494
+DAMAC Hills,65,15,1,5.23,2.57897
+DAMAC Hills,65,15,2,4.61,0.82948
+DAMAC Hills,65,15,3,3.99,
+DAMAC Hills,65,20,0,5.85,6.57508
+DAMAC Hills,65,20,1,5.23,5.19029
+DAMAC Hills,65,20,2,4.61,3.71418
+DAMAC Hills,65,20,3,3.99,2.119
+DAMAC Hills,65,25,0,5.85,7.66871
+DAMAC Hills,65,25,1,5.23,6.42475
+DAMAC Hills,65,25,2,4.61,5.11015
+DAMAC Hills,65,25,3,3.99,3.7023
+Dubai Healthcare City 2,50,15,0,5.63,7.69859
+Dubai Healthcare City 2,50,15,1,5.068333,6.01601
+Dubai Healthcare City 2,50,15,2,4.506667,4.22693
+Dubai Healthcare City 2,50,15,3,3.945,2.30181
+Dubai Healthcare City 2,50,20,0,5.63,9.59484
+Dubai Healthcare City 2,50,20,1,5.068333,8.13277
+Dubai Healthcare City 2,50,20,2,4.506667,6.59389
+Dubai Healthcare City 2,50,20,3,3.945,4.9555
+Dubai Healthcare City 2,50,25,0,5.63,10.41803
+Dubai Healthcare City 2,50,25,1,5.068333,9.08059
+Dubai Healthcare City 2,50,25,2,4.506667,7.68568
+Dubai Healthcare City 2,50,25,3,3.945,6.21488
+Dubai Healthcare City 2,60,15,0,5.63,4.82958
+Dubai Healthcare City 2,60,15,1,5.068333,3.27604
+Dubai Healthcare City 2,60,15,2,4.506667,1.61483
+Dubai Healthcare City 2,60,15,3,3.945,
+Dubai Healthcare City 2,60,20,0,5.63,7.11048
+Dubai Healthcare City 2,60,20,1,5.068333,5.78241
+Dubai Healthcare City 2,60,20,2,4.506667,4.37507
+Dubai Healthcare City 2,60,20,3,3.945,2.86606
+Dubai Healthcare City 2,60,25,0,5.63,8.15248
+Dubai Healthcare City 2,60,25,1,5.068333,6.95538
+Dubai Healthcare City 2,60,25,2,4.506667,5.6973
+Dubai Healthcare City 2,60,25,3,3.945,4.36001
+Dubai Healthcare City 2,65,15,0,5.63,3.64035
+Dubai Healthcare City 2,65,15,1,5.068333,2.13592
+Dubai Healthcare City 2,65,15,2,4.506667,0.52357
+Dubai Healthcare City 2,65,15,3,3.945,
+Dubai Healthcare City 2,65,20,0,5.63,6.0928
+Dubai Healthcare City 2,65,20,1,5.068333,4.81514
+Dubai Healthcare City 2,65,20,2,4.506667,3.45749
+Dubai Healthcare City 2,65,20,3,3.945,1.99759
+Dubai Healthcare City 2,65,25,0,5.63,7.23429
+Dubai Healthcare City 2,65,25,1,5.068333,6.08955
+Dubai Healthcare City 2,65,25,2,4.506667,4.88273
+Dubai Healthcare City 2,65,25,3,3.945,3.59567
+Sobha Hartland,50,15,0,5.47,7.22877
+Sobha Hartland,50,15,1,4.9475,5.64097
+Sobha Hartland,50,15,2,4.425,3.9563
+Sobha Hartland,50,15,3,3.9025,2.14952
+Sobha Hartland,50,20,0,5.47,9.18513
+Sobha Hartland,50,20,1,4.9475,7.80885
+Sobha Hartland,50,20,2,4.425,6.3625
+Sobha Hartland,50,20,3,3.9025,4.82664
+Sobha Hartland,50,25,0,5.47,10.04205
+Sobha Hartland,50,25,1,4.9475,8.78589
+Sobha Hartland,50,25,2,4.425,7.47707
+Sobha Hartland,50,25,3,3.9025,6.09982
+Sobha Hartland,60,15,0,5.47,4.39666
+Sobha Hartland,60,15,1,4.9475,2.9286
+Sobha Hartland,60,15,2,4.425,1.36273
+Sobha Hartland,60,15,3,3.9025,
+Sobha Hartland,60,20,0,5.47,6.7392
+Sobha Hartland,60,20,1,4.9475,5.48699
+Sobha Hartland,60,20,2,4.425,4.16262
+Sobha Hartland,60,20,3,3.9025,2.74691
+Sobha Hartland,60,25,0,5.47,7.81684
+Sobha Hartland,60,25,1,4.9475,6.6904
+Sobha Hartland,60,25,2,4.425,5.5083
+Sobha Hartland,60,25,3,3.9025,4.25492
+Sobha Hartland,65,15,0,5.47,3.22145
+Sobha Hartland,65,15,1,4.9475,1.799
+Sobha Hartland,65,15,2,4.425,0.27856
+Sobha Hartland,65,15,3,3.9025,
+Sobha Hartland,65,20,0,5.47,5.73596
+Sobha Hartland,65,20,1,4.9475,4.53046
+Sobha Hartland,65,20,2,4.425,3.25221
+Sobha Hartland,65,20,3,3.9025,1.88214
+Sobha Hartland,65,25,0,5.47,6.91368
+Sobha Hartland,65,25,1,4.9475,5.83569
+Sobha Hartland,65,25,2,4.425,4.70109
+Sobha Hartland,65,25,3,3.9025,3.49435
+Business Bay,50,15,0,5.37,6.93145
+Business Bay,50,15,1,4.829167,5.2687
+Business Bay,50,15,2,4.288333,3.49674
+Business Bay,50,15,3,3.7475,1.58515
+Business Bay,50,20,0,5.37,8.92643
+Business Bay,50,20,1,4.829167,7.48802
+Business Bay,50,20,2,4.288333,5.97036
+Business Bay,50,20,3,3.7475,4.35004
+Business Bay,50,25,0,5.37,9.80513
+Business Bay,50,25,1,4.829167,8.49457
+Business Bay,50,25,2,4.288333,7.1242
+Business Bay,50,25,3,3.7475,5.67502
+Business Bay,60,15,0,5.37,4.12233
+Business Bay,60,15,1,4.829167,2.5833
+Business Bay,60,15,2,4.288333,0.93412
+Business Bay,60,15,3,3.7475,
+Business Bay,60,20,0,5.37,6.50442
+Business Bay,60,20,1,4.829167,5.19396
+Business Bay,60,20,2,4.288333,3.80207
+Business Bay,60,20,3,3.7475,2.30565
+Business Bay,60,25,0,5.37,7.60498
+Business Bay,60,25,1,4.829167,6.42804
+Business Bay,60,25,2,4.288333,5.18811
+Business Bay,60,25,3,3.7475,3.86636
+Business Bay,65,15,0,5.37,2.95588
+Business Bay,65,15,1,4.829167,1.464
+Business Bay,65,15,2,4.288333,
+Business Bay,65,15,3,3.7475,
+Business Bay,65,20,0,5.37,5.51016
+Business Bay,65,20,1,4.829167,4.24793
+Business Bay,65,20,2,4.288333,2.90364
+Business Bay,65,20,3,3.7475,1.45435
+Business Bay,65,25,0,5.37,6.71117
+Business Bay,65,25,1,4.829167,5.58417
+Business Bay,65,25,2,4.288333,4.39317
+Business Bay,65,25,3,3.7475,3.11947
+Dubai Hills Estate,50,15,0,5.16,6.29725
+Dubai Hills Estate,50,15,1,4.655,4.71124
+Dubai Hills Estate,50,15,2,4.15,3.02255
+Dubai Hills Estate,50,15,3,3.645,1.20379
+Dubai Hills Estate,50,20,0,5.16,8.37614
+Dubai Hills Estate,50,20,1,4.655,7.0089
+Dubai Hills Estate,50,20,2,4.15,5.56682
+Dubai Hills Estate,50,20,3,3.645,4.02882
+Dubai Hills Estate,50,25,0,5.16,9.30239
+Dubai Hills Estate,50,25,1,4.655,8.06058
+Dubai Hills Estate,50,25,2,4.15,6.76196
+Dubai Hills Estate,50,25,3,3.645,5.3894
+Dubai Hills Estate,60,15,0,5.16,3.5363
+Dubai Hills Estate,60,15,1,4.655,2.06547
+Dubai Hills Estate,60,15,2,4.15,0.49124
+Dubai Hills Estate,60,15,3,3.645,
+Dubai Hills Estate,60,20,0,5.16,6.00408
+Dubai Hills Estate,60,20,1,4.655,4.75557
+Dubai Hills Estate,60,20,2,4.15,3.43039
+Dubai Hills Estate,60,20,3,3.645,2.00774
+Dubai Hills Estate,60,25,0,5.16,7.15452
+Dubai Hills Estate,60,25,1,4.655,6.03639
+Dubai Hills Estate,60,25,2,4.15,4.85873
+Dubai Hills Estate,60,25,3,3.645,3.60458
+Dubai Hills Estate,65,15,0,5.16,2.38819
+Dubai Hills Estate,65,15,1,4.655,0.96132
+Dubai Hills Estate,65,15,2,4.15,
+Dubai Hills Estate,65,15,3,3.645,
+Dubai Hills Estate,65,20,0,5.16,5.02863
+Dubai Hills Estate,65,20,1,4.655,3.82492
+Dubai Hills Estate,65,20,2,4.15,2.54405
+Dubai Hills Estate,65,20,3,3.645,1.16533
+Dubai Hills Estate,65,25,0,5.16,6.28022
+Dubai Hills Estate,65,25,1,4.655,5.20838
+Dubai Hills Estate,65,25,2,4.15,4.07616
+Dubai Hills Estate,65,25,3,3.645,2.86671
+Dubai Marina,50,15,0,4.92,5.55491
+Dubai Marina,50,15,1,4.433333,3.98405
+Dubai Marina,50,15,2,3.946667,2.30776
+Dubai Marina,50,15,3,3.46,0.49771
+Dubai Marina,50,20,0,4.92,7.73462
+Dubai Marina,50,20,1,4.433333,6.38621
+Dubai Marina,50,20,2,3.946667,4.96054
+Dubai Marina,50,20,3,3.46,3.43581
+Dubai Marina,50,25,0,4.92,8.71843
+Dubai Marina,50,25,1,4.433333,7.49843
+Dubai Marina,50,25,2,3.946667,6.21938
+Dubai Marina,50,25,3,3.46,4.86353
+Dubai Marina,60,15,0,4.92,2.84881
+Dubai Marina,60,15,1,4.433333,1.38859
+Dubai Marina,60,15,2,3.946667,
+Dubai Marina,60,15,3,3.46,
+Dubai Marina,60,20,0,4.92,5.41923
+Dubai Marina,60,20,1,4.433333,4.1844
+Dubai Marina,60,20,2,3.946667,2.87072
+Dubai Marina,60,20,3,3.46,1.45668
+Dubai Marina,60,25,0,4.92,6.62969
+Dubai Marina,60,25,1,4.433333,5.52767
+Dubai Marina,60,25,2,3.946667,4.36412
+Dubai Marina,60,25,3,3.46,3.12151
+Dubai Marina,65,15,0,4.92,1.7216
+Dubai Marina,65,15,1,4.433333,0.3037
+Dubai Marina,65,15,2,3.946667,
+Dubai Marina,65,15,3,3.46,
+Dubai Marina,65,20,0,4.92,4.46514
+Dubai Marina,65,20,1,4.433333,3.27325
+Dubai Marina,65,20,2,3.946667,2.0021
+Dubai Marina,65,20,3,3.46,0.63029
+Dubai Marina,65,25,0,4.92,5.7775
+Dubai Marina,65,25,1,4.433333,4.7197
+Dubai Marina,65,25,2,3.946667,3.59963
+Dubai Marina,65,25,3,3.46,2.39985
+Dubai Creek Harbour,50,15,0,4.61,4.56527
+Dubai Creek Harbour,50,15,1,4.16,3.05715
+Dubai Creek Harbour,50,15,2,3.71,1.4464
+Dubai Creek Harbour,50,15,3,3.26,
+Dubai Creek Harbour,50,20,0,4.61,6.8837
+Dubai Creek Harbour,50,20,1,4.16,5.59622
+Dubai Creek Harbour,50,20,2,3.71,4.2331
+Dubai Creek Harbour,50,20,3,3.26,2.77361
+Dubai Creek Harbour,50,25,0,4.61,7.94738
+Dubai Creek Harbour,50,25,1,4.16,6.78832
+Dubai Creek Harbour,50,25,2,3.71,5.57098
+Dubai Creek Harbour,50,25,3,3.26,4.27847
+Dubai Creek Harbour,60,15,0,4.61,1.92972
+Dubai Creek Harbour,60,15,1,4.16,0.52357
+Dubai Creek Harbour,60,15,2,3.71,
+Dubai Creek Harbour,60,15,3,3.26,
+Dubai Creek Harbour,60,20,0,4.61,4.64085
+Dubai Creek Harbour,60,20,1,4.16,3.45749
+Dubai Creek Harbour,60,20,2,3.71,2.19725
+Dubai Creek Harbour,60,20,3,3.26,0.83969
+Dubai Creek Harbour,60,25,0,4.61,5.93408
+Dubai Creek Harbour,60,25,1,4.16,4.88273
+Dubai Creek Harbour,60,25,2,3.71,3.77105
+Dubai Creek Harbour,60,25,3,3.26,2.5824
+Dubai Creek Harbour,65,15,0,4.61,0.82948
+Dubai Creek Harbour,65,15,1,4.16,
+Dubai Creek Harbour,65,15,2,3.71,
+Dubai Creek Harbour,65,15,3,3.26,
+Dubai Creek Harbour,65,20,0,4.61,3.71418
+Dubai Creek Harbour,65,20,1,4.16,2.57028
+Dubai Creek Harbour,65,20,2,3.71,1.34919
+Dubai Creek Harbour,65,20,3,3.26,0.03061
+Dubai Creek Harbour,65,25,0,4.61,5.11015
+Dubai Creek Harbour,65,25,1,4.16,4.09927
+Dubai Creek Harbour,65,25,2,3.71,3.02746
+Dubai Creek Harbour,65,25,3,3.26,1.87818
+Downtown Dubai,50,15,0,4.54,4.33656
+Downtown Dubai,50,15,1,4.099167,2.8459
+Downtown Dubai,50,15,2,3.658333,1.25378
+Downtown Dubai,50,15,3,3.2175,
+Downtown Dubai,50,20,0,4.54,6.68774
+Downtown Dubai,50,20,1,4.099167,5.41676
+Downtown Dubai,50,20,2,3.658333,4.07089
+Downtown Dubai,50,20,3,3.2175,2.62982
+Downtown Dubai,50,25,0,4.54,7.77037
+Downtown Dubai,50,25,1,4.099167,6.62748
+Downtown Dubai,50,25,2,3.658333,5.42677
+Downtown Dubai,50,25,3,3.2175,4.15172
+Downtown Dubai,60,15,0,4.54,1.7169
+Downtown Dubai,60,15,1,4.099167,0.32609
+Downtown Dubai,60,15,2,3.658333,
+Downtown Dubai,60,15,3,3.2175,
+Downtown Dubai,60,20,0,4.54,4.46118
+Downtown Dubai,60,20,1,4.099167,3.292
+Downtown Dubai,60,20,2,3.658333,2.04678
+Downtown Dubai,60,20,3,3.2175,0.70548
+Downtown Dubai,60,25,0,4.54,5.77397
+Downtown Dubai,60,25,1,4.099167,4.73628
+Downtown Dubai,60,25,2,3.658333,3.63886
+Downtown Dubai,60,25,3,3.2175,2.46538
+Downtown Dubai,65,15,0,4.54,0.62275
+Downtown Dubai,65,15,1,4.099167,
+Downtown Dubai,65,15,2,3.658333,
+Downtown Dubai,65,15,3,3.2175,
+Downtown Dubai,65,20,0,4.54,3.54066
+Downtown Dubai,65,20,1,4.099167,2.4101
+Downtown Dubai,65,20,2,3.658333,1.20321
+Downtown Dubai,65,20,3,3.2175,
+Downtown Dubai,65,25,0,4.54,4.95638
+Downtown Dubai,65,25,1,4.099167,3.95825
+Downtown Dubai,65,25,2,3.658333,2.89982
+Downtown Dubai,65,25,3,3.2175,1.76485
+Palm Jumeirah,50,15,0,3.92,2.21235
+Palm Jumeirah,50,15,1,3.506667,0.67808
+Palm Jumeirah,50,15,2,3.093333,
+Palm Jumeirah,50,15,3,2.68,
+Palm Jumeirah,50,20,0,3.92,4.87979
+Palm Jumeirah,50,20,1,3.506667,3.58708
+Palm Jumeirah,50,20,2,3.093333,2.20304
+Palm Jumeirah,50,20,3,2.68,0.70072
+Palm Jumeirah,50,25,0,3.92,6.14727
+Palm Jumeirah,50,25,1,3.506667,4.9975
+Palm Jumeirah,50,25,2,3.093333,3.77615
+Palm Jumeirah,50,25,3,2.68,2.46123
+Palm Jumeirah,60,15,0,3.92,
+Palm Jumeirah,60,15,1,3.506667,
+Palm Jumeirah,60,15,2,3.093333,
+Palm Jumeirah,60,15,3,2.68,
+Palm Jumeirah,60,20,0,3.92,2.79607
+Palm Jumeirah,60,20,1,3.506667,1.59738
+Palm Jumeirah,60,20,2,3.093333,0.3067
+Palm Jumeirah,60,20,3,2.68,
+Palm Jumeirah,60,25,0,3.92,4.29827
+Palm Jumeirah,60,25,1,3.506667,3.24471
+Palm Jumeirah,60,25,2,3.093333,2.11814
+Palm Jumeirah,60,25,3,2.68,0.89687
+Palm Jumeirah,65,15,0,3.92,
+Palm Jumeirah,65,15,1,3.506667,
+Palm Jumeirah,65,15,2,3.093333,
+Palm Jumeirah,65,15,3,2.68,
+Palm Jumeirah,65,20,0,3.92,1.92977
+Palm Jumeirah,65,20,1,3.506667,0.76695
+Palm Jumeirah,65,20,2,3.093333,
+Palm Jumeirah,65,20,3,2.68,
+Palm Jumeirah,65,25,0,3.92,3.53614
+Palm Jumeirah,65,25,1,3.506667,2.51897
+Palm Jumeirah,65,25,2,3.093333,1.4284
+Palm Jumeirah,65,25,3,2.68,0.24289

@@ -1,0 +1,24 @@
+# When does Dubai rent stop covering the mortgage?
+
+> At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs.
+
+Apartment yields for December 2025 to November 2026 · Illustrative fixed-rate loans
+
+At ten months of rent the median break-even loan rate across the 26 areas is about 6.38%. Allowing another 0.5% of the purchase price in annual costs cuts the count covering a 6% loan from 17 to 10 at published precision.
+
+Calculate monthly principal and interest on a level-payment loan. Subtract the full annual service charge and any lost gross rent from rent. Solve for the annual loan rate at which the remainder equals twelve payments.
+
+Area averages from matched apartments. Hypothetical constant rates, loan shares and rent interruptions. Positive cash balances omit other costs and say nothing about individual approvals or investment returns.
+
+عند تمويل ٦٠٪ من السعر لمدة ٢٥ عاماً بفائدة ٦٪، يغطي متوسط الإيجار بعد رسوم الخدمات الأقساط في ٢٣ من أصل ٢٦ منطقة بدبي، وينخفض العدد إلى ١٧ عند فقدان إيجار شهرين، قبل النفقات الأخرى.
+
+## Citation
+Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://github.com/taza-ae/dubai-rent-vs-mortgage/releases/tag/v1.0.0
+- [Full study](https://github.com/taza-ae/dubai-rent-vs-mortgage)
+- [Method](https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/METHOD.md)
+- [Article and data rights](https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/NOTICE.md)
+- [Interactive](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html)
+- [CSV](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/data.csv)
+- [JSON](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/records.json)
+- [Schema](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/datapackage.json)
+- [All tables](https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage)

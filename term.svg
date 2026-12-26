@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 598" width="1060" height="598" role="img" aria-labelledby="title desc">
+<title id="title">A shorter term needs more rent each year</title><desc id="desc">Annual principal and interest on AED 600,000 at 6%  /  Equal monthly payments, AED</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="45.00" text-anchor="start" font-size="18" font-weight="700" fill="#077568">TAZA     /     DUBAI     +     LOAN TERM</text>
+<text x="38.00" y="98.00" text-anchor="start" font-size="37" font-weight="700" fill="#10284c">A shorter term needs more rent each year</text>
+<text x="38.00" y="138.00" text-anchor="start" font-size="21" font-weight="400" fill="#49616c">Annual principal and interest on AED 600,000 at 6%  /  Equal monthly payments, AED</text>
+<text x="39.00" y="214.00" text-anchor="start" font-size="20" font-weight="700" fill="#49616c">Term</text>
+<text x="1016.00" y="214.00" text-anchor="end" font-size="20" font-weight="700" fill="#49616c">Annual payments</text>
+<text x="39.00" y="278.00" text-anchor="start" font-size="22" font-weight="700" fill="#10284c">15 years</text>
+<path d="M205.00 271.00 L865.00 271.00" stroke="#e6eff1" stroke-width="32" fill="none"/>
+<path d="M205.00 271.00 L821.92 271.00" stroke="#b64216" stroke-width="32" fill="none"/>
+<text x="1018.00" y="278.00" text-anchor="end" font-size="21" font-weight="700" fill="#10284c">60,758</text>
+<text x="39.00" y="353.00" text-anchor="start" font-size="22" font-weight="700" fill="#10284c">20 years</text>
+<path d="M205.00 346.00 L865.00 346.00" stroke="#e6eff1" stroke-width="32" fill="none"/>
+<path d="M205.00 346.00 L728.77 346.00" stroke="#077568" stroke-width="32" fill="none"/>
+<text x="1018.00" y="353.00" text-anchor="end" font-size="21" font-weight="700" fill="#10284c">51,583</text>
+<text x="39.00" y="428.00" text-anchor="start" font-size="22" font-weight="700" fill="#10284c">25 years</text>
+<path d="M205.00 421.00 L865.00 421.00" stroke="#e6eff1" stroke-width="32" fill="none"/>
+<path d="M205.00 421.00 L676.03 421.00" stroke="#077568" stroke-width="32" fill="none"/>
+<text x="1018.00" y="428.00" text-anchor="end" font-size="21" font-weight="700" fill="#10284c">46,390</text>
+<text x="39.00" y="492.00" text-anchor="start" font-size="21" font-weight="400" fill="#49616c">The shorter loan repays principal faster. The comparison excludes all fees.</text>
+<path d="M38.00 532.00 L1022.00 532.00" stroke="#d5dfdf" stroke-width="1" fill="none"/>
+<text x="38.00" y="572.00" text-anchor="start" font-size="17" font-weight="400" fill="#49616c">Taza  ·  taza.ae      /      Taza loan model checked against uae-eibor   •   Nominal rate fixed throughout each example</text>
+</g></svg>

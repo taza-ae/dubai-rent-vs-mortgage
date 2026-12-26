@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "When does Dubai rent stop covering the mortgage?"
+abstract: "At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs. Area averages from matched apartments. Hypothetical constant rates, loan shares and rent interruptions. Positive cash balances omit other costs and say nothing about individual approvals or investment returns. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-rent-vs-mortgage"
+url: "https://github.com/taza-ae/dubai-rent-vs-mortgage"
+license: MIT
+keywords: ["Dubai", "data journalism", "Dubai mortgage", "rental yield", "vacancy", "loan to value", "service charges", "debt service"]
