@@ -2,7 +2,7 @@
 
 # When does Dubai rent stop covering the mortgage?
 
-**Apartment yields for December 2025 to November 2026 · Illustrative fixed-rate loans** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669641.svg)](https://doi.org/10.5281/zenodo.25669641) &nbsp; **Apartment yields for December 2025 to November 2026 · Illustrative fixed-rate loans** · [Taza Research](https://taza.ae/open-data/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -130,7 +130,7 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 <iframe title="When does Dubai rent stop covering the mortgage?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://github.com/taza-ae/dubai-rent-vs-mortgage/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://doi.org/10.5281/zenodo.25669641
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 

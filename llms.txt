@@ -13,7 +13,7 @@ Area averages from matched apartments. Hypothetical constant rates, loan shares 
 عند تمويل ٦٠٪ من السعر لمدة ٢٥ عاماً بفائدة ٦٪، يغطي متوسط الإيجار بعد رسوم الخدمات الأقساط في ٢٣ من أصل ٢٦ منطقة بدبي، وينخفض العدد إلى ١٧ عند فقدان إيجار شهرين، قبل النفقات الأخرى.
 
 ## Citation
-Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://github.com/taza-ae/dubai-rent-vs-mortgage/releases/tag/v1.0.0
+Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://doi.org/10.5281/zenodo.25669641
 - [Full study](https://github.com/taza-ae/dubai-rent-vs-mortgage)
 - [Method](https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/NOTICE.md)

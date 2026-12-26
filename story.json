@@ -6,7 +6,7 @@
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-rent-vs-mortgage",
-  "credit": "Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://github.com/taza-ae/dubai-rent-vs-mortgage/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://doi.org/10.5281/zenodo.25669641",
   "provider": "Dubai Land Department · Taza rental yields · Central Bank of the UAE",
   "license": "CC BY 4.0",
   "terms": "https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/NOTICE.md",
@@ -25,7 +25,7 @@
   "html": "<iframe title=\"When does Dubai rent stop covering the mortgage?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
   "inputs": "https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/METHOD.md",
   "headline": "At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs.",
-  "doi": null,
+  "doi": "https://doi.org/10.5281/zenodo.25669641",
   "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html",
   "notebook": "https://github.com/taza-ae/dubai-rent-vs-mortgage/blob/main/study.ipynb",
   "supplementary_tables": [
