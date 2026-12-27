@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-vs-mortgage&utm_content=cover"><img src="cover.jpg" alt="At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-rent-vs-mortgage/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-vs-mortgage&utm_content=cover"><img src="cover.jpg" alt="At 6% over 25 years with 60% financed, rent after service charges covers scheduled payments in 23 of 26 Dubai area averages with all twelve months collected. With two months of gross rent lost, 17 still cover the payments before other costs." width="100%"></a></p>
 
 # When does Dubai rent stop covering the mortgage?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669641.svg)](https://doi.org/10.5281/zenodo.25669641) &nbsp; **Apartment yields for December 2025 to November 2026 · Illustrative fixed-rate loans** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669641.svg)](https://doi.org/10.5281/zenodo.25669641) &nbsp; **Apartment yields for December 2025 to November 2026 · Illustrative fixed-rate loans** · [Read the study on Taza](https://taza.ae/research/studies/dubai-rent-vs-mortgage/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
