@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669641.svg)](https://doi.org/10.5281/zenodo.25669641) &nbsp; **Apartment yields for December 2025 to November 2026 · Illustrative fixed-rate loans** · [Read the study on Taza](https://taza.ae/research/studies/dubai-rent-vs-mortgage/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-rent-vs-mortgage/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-vs-mortgage) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **Two months without rent leave just AED 110 a year between the average yield in Jumeirah Lakes Towers and the payments on a hypothetical Dubai investment mortgage for every AED 1 million of purchase price.** At the same price and on the same loan terms, the figure in Jumeirah Village Circle is about AED 2,727. In Dubai Marina there is a shortfall of about AED 6,923.
 
@@ -127,10 +127,11 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="When does Dubai rent stop covering the mortgage?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-rent-vs-mortgage/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="When does Dubai rent stop covering the mortgage?" src="https://taza.ae/research/desk/dubai-rent-vs-mortgage/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-rent-vs-mortgage/">Taza Research (taza.ae)</a> · When does Dubai rent stop covering the mortgage?<br>Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE.</p>
 ```
 
-> Taza (https://taza.ae/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://doi.org/10.5281/zenodo.25669641
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-rent-vs-mortgage/), “When does Dubai rent stop covering the mortgage?” v1.0.0. Data from Dubai Land Department · Taza rental yields · Central Bank of the UAE. https://doi.org/10.5281/zenodo.25669641
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
